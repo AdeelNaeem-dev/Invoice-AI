@@ -137,7 +137,7 @@ Measured on 2026-12-10 on a 4-thread Intel laptop with 8 GB RAM, Windows 10. Ful
 
 ## Privacy and security
 
-- No authentication: run it for one user, bound to `127.0.0.1` (the default). Do not expose it to a network.
+- Run locally, there is no authentication: keep it bound to `127.0.0.1` (the default). To put it online, use the hosted build below, which adds a password.
 - The API rejects writes from other web origins and unknown `Host` headers.
 - File types are checked by content, uploads are limited to 10 MB, and very large images are refused.
 - Uploads and the database live in `backend/data/`, which Git ignores. They are not encrypted.
@@ -163,3 +163,14 @@ Measured on 2026-12-10 on a 4-thread Intel laptop with 8 GB RAM, Windows 10. Ful
 ![Dashboard](docs/screenshots/dashboard.png)
 ![Review](docs/screenshots/review.png)
 ![Analytics](docs/screenshots/analytics.png)
+
+## Hosting (optional)
+
+The `Dockerfile` runs the web app and the API as one service behind a sign-in page (username and password). On Railway:
+
+1. Deploy the repository as one service. Leave **Root Directory** empty.
+2. Add the variable `APP_PASSWORD` (12 characters or more). `APP_USER` is optional and defaults to `admin`.
+3. Attach a volume mounted at `/data`. Without it, records are lost on every redeploy.
+4. Under **Settings → Networking**, generate a domain.
+
+There is one shared account, and wrong guesses are only slowed, not blocked, so use a long random password. Hosted documents are stored on the hosting provider's servers, so back up the volume.

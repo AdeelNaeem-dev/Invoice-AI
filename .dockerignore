@@ -1,0 +1,9 @@
+# Never put local records into an image
+backend/data
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+**/.next
+**/.env*
+.git

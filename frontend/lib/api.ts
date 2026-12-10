@@ -37,6 +37,10 @@ export async function api<T>(path: string, init?: RequestInit): Promise<T> {
   } catch {
     throw new ApiError("Cannot reach the API. Is the backend running?", 0);
   }
+  // The hosted sign-in has run out.
+  // A full page load on purpose: it drops everything fetched while signed in.
+  // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+  if (response.status === 401) window.location.assign("/login");
   if (!response.ok) throw toApiError(response.status, await response.json().catch(() => null));
   return (response.status === 204 ? undefined : await response.json()) as T;
 }

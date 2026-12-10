@@ -89,7 +89,8 @@ export default function UploadPage() {
       >
         <span className="font-medium">Drop invoices or receipts here, or click to choose</span>
         <span className="mt-1 text-sm text-slate-500">
-          PDF, JPG or PNG, up to 10 MB. Only page 1 of a PDF is read. Files stay on this computer.
+          PDF, JPG or PNG, up to 10 MB. Only page 1 of a PDF is read.
+          {process.env.NEXT_PUBLIC_HOSTED === "1" ? "" : " Files stay on this computer."}
         </span>
         <input
           type="file"

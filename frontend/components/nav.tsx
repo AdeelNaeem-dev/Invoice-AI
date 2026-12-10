@@ -12,6 +12,8 @@ const LINKS = [
   { href: "/analytics", label: "Customers & analytics", icon: ChartColumn },
 ];
 
+const hosted = process.env.NEXT_PUBLIC_HOSTED === "1";
+
 /** Left sidebar on desktop; a compact top bar with the same links on small screens. */
 export function Nav() {
   const path = usePathname();
@@ -41,13 +43,31 @@ export function Nav() {
             </Link>
           );
         })}
+        {hosted && (
+          <form method="post" action="/auth" className="lg:hidden">
+            <input type="hidden" name="action" value="signout" />
+            <button type="submit" className="whitespace-nowrap px-3 py-2 text-sm font-medium text-slate-400">
+              Sign out
+            </button>
+          </form>
+        )}
       </nav>
       <div className="mt-auto hidden border-t border-white/10 px-5 py-4 text-xs text-slate-400 lg:block">
         <p className="flex items-center gap-2 font-medium text-slate-200">
           <ShieldCheck className="size-4 text-teal-400" aria-hidden />
-          Local processing
+          {hosted ? "Private server" : "Local processing"}
         </p>
-        <p className="mt-1">Documents stay on this computer.</p>
+        <p className="mt-1">
+          {hosted ? "Documents are stored on your server." : "Documents stay on this computer."}
+        </p>
+        {hosted && (
+          <form method="post" action="/auth" className="mt-3">
+            <input type="hidden" name="action" value="signout" />
+            <button type="submit" className="font-medium text-slate-200 underline">
+              Sign out
+            </button>
+          </form>
+        )}
       </div>
     </aside>
   );
