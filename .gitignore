@@ -1,0 +1,19 @@
+# Local data: uploaded documents and the database never go into Git
+backend/data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Next.js (see also frontend/.gitignore)
+node_modules/
+.next/
+
+# Secrets and OS noise
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "vendor": "Northwind Traders Ltd",
+  "invoice_number": "NO-2025-4119",
+  "issue_date": "2025-02-25",
+  "currency": "USD",
+  "subtotal": "2067.51",
+  "tax": "165.40",
+  "total": "2232.91"
+}

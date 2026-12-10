@@ -1,0 +1,272 @@
+[
+  {
+    "id": "dev_a1",
+    "layout": "a",
+    "split": "dev",
+    "pdf": "dev_a1.pdf",
+    "scan": "dev_a1_scan.png",
+    "clean_scan": true,
+    "truth": "dev_a1.json"
+  },
+  {
+    "id": "dev_a2",
+    "layout": "a",
+    "split": "dev",
+    "pdf": "dev_a2.pdf",
+    "scan": "dev_a2_scan.jpg",
+    "clean_scan": true,
+    "truth": "dev_a2.json"
+  },
+  {
+    "id": "dev_a3",
+    "layout": "a",
+    "split": "dev",
+    "pdf": "dev_a3.pdf",
+    "scan": "dev_a3_scan.png",
+    "clean_scan": true,
+    "truth": "dev_a3.json"
+  },
+  {
+    "id": "dev_a4",
+    "layout": "a",
+    "split": "dev",
+    "pdf": "dev_a4.pdf",
+    "scan": "dev_a4_scan.jpg",
+    "clean_scan": true,
+    "truth": "dev_a4.json"
+  },
+  {
+    "id": "dev_a5",
+    "layout": "a",
+    "split": "dev",
+    "pdf": "dev_a5.pdf",
+    "scan": "dev_a5_scan.png",
+    "clean_scan": false,
+    "truth": "dev_a5.json"
+  },
+  {
+    "id": "dev_b1",
+    "layout": "b",
+    "split": "dev",
+    "pdf": "dev_b1.pdf",
+    "scan": "dev_b1_scan.png",
+    "clean_scan": true,
+    "truth": "dev_b1.json"
+  },
+  {
+    "id": "dev_b2",
+    "layout": "b",
+    "split": "dev",
+    "pdf": "dev_b2.pdf",
+    "scan": "dev_b2_scan.jpg",
+    "clean_scan": true,
+    "truth": "dev_b2.json"
+  },
+  {
+    "id": "dev_b3",
+    "layout": "b",
+    "split": "dev",
+    "pdf": "dev_b3.pdf",
+    "scan": "dev_b3_scan.png",
+    "clean_scan": true,
+    "truth": "dev_b3.json"
+  },
+  {
+    "id": "dev_b4",
+    "layout": "b",
+    "split": "dev",
+    "pdf": "dev_b4.pdf",
+    "scan": "dev_b4_scan.jpg",
+    "clean_scan": true,
+    "truth": "dev_b4.json"
+  },
+  {
+    "id": "dev_b5",
+    "layout": "b",
+    "split": "dev",
+    "pdf": "dev_b5.pdf",
+    "scan": "dev_b5_scan.png",
+    "clean_scan": false,
+    "truth": "dev_b5.json"
+  },
+  {
+    "id": "dev_c1",
+    "layout": "c",
+    "split": "dev",
+    "pdf": "dev_c1.pdf",
+    "scan": "dev_c1_scan.png",
+    "clean_scan": true,
+    "truth": "dev_c1.json"
+  },
+  {
+    "id": "dev_c2",
+    "layout": "c",
+    "split": "dev",
+    "pdf": "dev_c2.pdf",
+    "scan": "dev_c2_scan.jpg",
+    "clean_scan": true,
+    "truth": "dev_c2.json"
+  },
+  {
+    "id": "dev_c3",
+    "layout": "c",
+    "split": "dev",
+    "pdf": "dev_c3.pdf",
+    "scan": "dev_c3_scan.png",
+    "clean_scan": true,
+    "truth": "dev_c3.json"
+  },
+  {
+    "id": "dev_c4",
+    "layout": "c",
+    "split": "dev",
+    "pdf": "dev_c4.pdf",
+    "scan": "dev_c4_scan.jpg",
+    "clean_scan": true,
+    "truth": "dev_c4.json"
+  },
+  {
+    "id": "dev_c5",
+    "layout": "c",
+    "split": "dev",
+    "pdf": "dev_c5.pdf",
+    "scan": "dev_c5_scan.png",
+    "clean_scan": false,
+    "truth": "dev_c5.json"
+  },
+  {
+    "id": "heldout_d1",
+    "layout": "d",
+    "split": "heldout",
+    "pdf": "heldout_d1.pdf",
+    "scan": "heldout_d1_scan.png",
+    "clean_scan": true,
+    "truth": "heldout_d1.json"
+  },
+  {
+    "id": "heldout_d2",
+    "layout": "d",
+    "split": "heldout",
+    "pdf": "heldout_d2.pdf",
+    "scan": "heldout_d2_scan.jpg",
+    "clean_scan": true,
+    "truth": "heldout_d2.json"
+  },
+  {
+    "id": "heldout_d3",
+    "layout": "d",
+    "split": "heldout",
+    "pdf": "heldout_d3.pdf",
+    "scan": "heldout_d3_scan.png",
+    "clean_scan": true,
+    "truth": "heldout_d3.json"
+  },
+  {
+    "id": "heldout_d4",
+    "layout": "d",
+    "split": "heldout",
+    "pdf": "heldout_d4.pdf",
+    "scan": "heldout_d4_scan.jpg",
+    "clean_scan": true,
+    "truth": "heldout_d4.json"
+  },
+  {
+    "id": "heldout_d5",
+    "layout": "d",
+    "split": "heldout",
+    "pdf": "heldout_d5.pdf",
+    "scan": "heldout_d5_scan.png",
+    "clean_scan": false,
+    "truth": "heldout_d5.json"
+  },
+  {
+    "id": "heldout_e1",
+    "layout": "e",
+    "split": "heldout",
+    "pdf": "heldout_e1.pdf",
+    "scan": "heldout_e1_scan.png",
+    "clean_scan": true,
+    "truth": "heldout_e1.json"
+  },
+  {
+    "id": "heldout_e2",
+    "layout": "e",
+    "split": "heldout",
+    "pdf": "heldout_e2.pdf",
+    "scan": "heldout_e2_scan.jpg",
+    "clean_scan": true,
+    "truth": "heldout_e2.json"
+  },
+  {
+    "id": "heldout_e3",
+    "layout": "e",
+    "split": "heldout",
+    "pdf": "heldout_e3.pdf",
+    "scan": "heldout_e3_scan.png",
+    "clean_scan": true,
+    "truth": "heldout_e3.json"
+  },
+  {
+    "id": "heldout_e4",
+    "layout": "e",
+    "split": "heldout",
+    "pdf": "heldout_e4.pdf",
+    "scan": "heldout_e4_scan.jpg",
+    "clean_scan": true,
+    "truth": "heldout_e4.json"
+  },
+  {
+    "id": "heldout_e5",
+    "layout": "e",
+    "split": "heldout",
+    "pdf": "heldout_e5.pdf",
+    "scan": "heldout_e5_scan.png",
+    "clean_scan": false,
+    "truth": "heldout_e5.json"
+  },
+  {
+    "id": "heldout_f1",
+    "layout": "f",
+    "split": "heldout",
+    "pdf": "heldout_f1.pdf",
+    "scan": "heldout_f1_scan.png",
+    "clean_scan": true,
+    "truth": "heldout_f1.json"
+  },
+  {
+    "id": "heldout_f2",
+    "layout": "f",
+    "split": "heldout",
+    "pdf": "heldout_f2.pdf",
+    "scan": "heldout_f2_scan.jpg",
+    "clean_scan": true,
+    "truth": "heldout_f2.json"
+  },
+  {
+    "id": "heldout_f3",
+    "layout": "f",
+    "split": "heldout",
+    "pdf": "heldout_f3.pdf",
+    "scan": "heldout_f3_scan.png",
+    "clean_scan": true,
+    "truth": "heldout_f3.json"
+  },
+  {
+    "id": "heldout_f4",
+    "layout": "f",
+    "split": "heldout",
+    "pdf": "heldout_f4.pdf",
+    "scan": "heldout_f4_scan.jpg",
+    "clean_scan": true,
+    "truth": "heldout_f4.json"
+  },
+  {
+    "id": "heldout_f5",
+    "layout": "f",
+    "split": "heldout",
+    "pdf": "heldout_f5.pdf",
+    "scan": "heldout_f5_scan.png",
+    "clean_scan": false,
+    "truth": "heldout_f5.json"
+  }
+]

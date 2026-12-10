@@ -1,0 +1,196 @@
+{
+  "measured_on": "2026-12-10",
+  "machine": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+    "logical_cpus": 4,
+    "ram_gb": 7.9,
+    "python": "3.12.6"
+  },
+  "dataset": "30 synthetic invoices, 6 layouts (3 development, 3 held out), each as text PDF and scan",
+  "field_accuracy": {
+    "dev_pdf": {
+      "overall": 1.0,
+      "fields_scored": 105,
+      "by_field": {
+        "vendor": 1.0,
+        "invoice_number": 1.0,
+        "issue_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    "dev_scan": {
+      "overall": 0.9714,
+      "fields_scored": 105,
+      "by_field": {
+        "vendor": 1.0,
+        "invoice_number": 1.0,
+        "issue_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 0.867,
+        "total": 0.933
+      }
+    },
+    "heldout_pdf": {
+      "overall": 0.9524,
+      "fields_scored": 105,
+      "by_field": {
+        "vendor": 1.0,
+        "invoice_number": 0.667,
+        "issue_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    "heldout_scan": {
+      "overall": 0.9333,
+      "fields_scored": 105,
+      "by_field": {
+        "vendor": 1.0,
+        "invoice_number": 0.533,
+        "issue_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    }
+  },
+  "ocr_character_accuracy": {
+    "clean": 0.9887,
+    "degraded": 0.99
+  },
+  "duplicate_detection": {
+    "uploads": 75,
+    "duplicates": 30,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.9474
+  },
+  "peak_backend_ram_mb": 266,
+  "seconds_per_page": {
+    "text_pdf": {
+      "pages": 30,
+      "median_s": 0.059,
+      "p95_s": 0.145
+    },
+    "ocr_scan": {
+      "pages": 30,
+      "median_s": 3.714,
+      "p95_s": 8.032
+    }
+  },
+  "errors": [
+    {
+      "id": "dev_c1",
+      "input": "scan",
+      "field": "tax",
+      "expected": "220.81",
+      "got": "384"
+    },
+    {
+      "id": "dev_c3",
+      "input": "scan",
+      "field": "total",
+      "expected": "2232.91",
+      "got": "2723291"
+    },
+    {
+      "id": "dev_c4",
+      "input": "scan",
+      "field": "tax",
+      "expected": "551.23",
+      "got": "51"
+    },
+    {
+      "id": "heldout_d5",
+      "input": "scan",
+      "field": "invoice_number",
+      "expected": "SI-2025-4910",
+      "got": "S1-2025-4910"
+    },
+    {
+      "id": "heldout_e2",
+      "input": "scan",
+      "field": "invoice_number",
+      "expected": "PI-2026-3200",
+      "got": "PL-2026-3200"
+    },
+    {
+      "id": "heldout_f1",
+      "input": "pdf",
+      "field": "invoice_number",
+      "expected": "BL-2025-3938",
+      "got": null
+    },
+    {
+      "id": "heldout_f1",
+      "input": "scan",
+      "field": "invoice_number",
+      "expected": "BL-2025-3938",
+      "got": null
+    },
+    {
+      "id": "heldout_f2",
+      "input": "pdf",
+      "field": "invoice_number",
+      "expected": "CE-2026-6378",
+      "got": null
+    },
+    {
+      "id": "heldout_f2",
+      "input": "scan",
+      "field": "invoice_number",
+      "expected": "CE-2026-6378",
+      "got": null
+    },
+    {
+      "id": "heldout_f3",
+      "input": "pdf",
+      "field": "invoice_number",
+      "expected": "MA-2025-2889",
+      "got": null
+    },
+    {
+      "id": "heldout_f3",
+      "input": "scan",
+      "field": "invoice_number",
+      "expected": "MA-2025-2889",
+      "got": null
+    },
+    {
+      "id": "heldout_f4",
+      "input": "pdf",
+      "field": "invoice_number",
+      "expected": "QU-2026-7311",
+      "got": null
+    },
+    {
+      "id": "heldout_f4",
+      "input": "scan",
+      "field": "invoice_number",
+      "expected": "QU-2026-7311",
+      "got": null
+    },
+    {
+      "id": "heldout_f5",
+      "input": "pdf",
+      "field": "invoice_number",
+      "expected": "FA-2025-6143",
+      "got": null
+    },
+    {
+      "id": "heldout_f5",
+      "input": "scan",
+      "field": "invoice_number",
+      "expected": "FA-2025-6143",
+      "got": null
+    }
+  ]
+}
