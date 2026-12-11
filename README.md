@@ -174,3 +174,7 @@ The `Dockerfile` runs the web app and the API as one service behind a sign-in pa
 4. Under **Settings → Networking**, generate a domain.
 
 There is one shared account, and wrong guesses are only slowed, not blocked, so use a long random password. Hosted documents are stored on the hosting provider's servers, so back up the volume.
+
+## Credits
+
+Icons: [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via `@solar-icons/react`.

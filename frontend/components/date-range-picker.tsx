@@ -1,6 +1,7 @@
 "use client";
 
-import { Calendar, ChevronDown } from "lucide-react";
+import { CalendarIcon } from "@solar-icons/react/linear/calendar";
+import { AltArrowDownIcon } from "@solar-icons/react/linear/alt-arrow-down";
 import { useEffect, useRef, useState } from "react";
 import { DayPicker } from "react-day-picker";
 import "react-day-picker/style.css";
@@ -83,10 +84,10 @@ export function DateRangePicker({ value, onChange }: { value: DateRange; onChang
         aria-haspopup="dialog"
         className={buttonVariants({ variant: "outline", className: "font-normal" })}
       >
-        <Calendar className="size-4 text-teal-700" aria-hidden />
+        <CalendarIcon className="size-4 text-teal-700" aria-hidden />
         <span className="sr-only">Date range: </span>
         {rangeLabel(value)}
-        <ChevronDown className="size-4 text-slate-400" aria-hidden />
+        <AltArrowDownIcon className="size-4 text-slate-400" aria-hidden />
       </button>
 
       {open && (

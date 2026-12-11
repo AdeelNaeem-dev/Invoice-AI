@@ -1,15 +1,20 @@
 "use client";
 
-import { ChartColumn, FileText, LayoutDashboard, ScanLine, ShieldCheck, Upload } from "lucide-react";
+import { ChartSquareIcon } from "@solar-icons/react/linear/chart-square";
+import { DocumentTextIcon } from "@solar-icons/react/linear/document-text";
+import { WidgetIcon } from "@solar-icons/react/linear/widget";
+import { ScannerIcon } from "@solar-icons/react/linear/scanner";
+import { ShieldCheckIcon } from "@solar-icons/react/linear/shield-check";
+import { UploadMinimalisticIcon } from "@solar-icons/react/linear/upload-minimalistic";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
-  { href: "/", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/upload", label: "Upload", icon: Upload },
-  { href: "/invoices", label: "All invoices", icon: FileText },
-  { href: "/analytics", label: "Customers & analytics", icon: ChartColumn },
+  { href: "/", label: "Dashboard", icon: WidgetIcon },
+  { href: "/upload", label: "Upload", icon: UploadMinimalisticIcon },
+  { href: "/invoices", label: "All invoices", icon: DocumentTextIcon },
+  { href: "/analytics", label: "Customers & analytics", icon: ChartSquareIcon },
 ];
 
 const hosted = process.env.NEXT_PUBLIC_HOSTED === "1";
@@ -21,7 +26,7 @@ export function Nav() {
     <aside className="bg-slate-950 text-slate-300 lg:fixed lg:inset-y-0 lg:left-0 lg:flex lg:w-64 lg:flex-col">
       <Link href="/" className="flex items-center gap-3 px-5 py-4 lg:h-16 lg:border-b lg:border-white/10">
         <span className="rounded-lg bg-teal-500 p-1.5 text-slate-950">
-          <ScanLine className="size-5" aria-hidden />
+          <ScannerIcon className="size-5" aria-hidden />
         </span>
         <span className="text-base font-semibold text-white">InvoiceFlow AI</span>
       </Link>
@@ -54,7 +59,7 @@ export function Nav() {
       </nav>
       <div className="mt-auto hidden border-t border-white/10 px-5 py-4 text-xs text-slate-400 lg:block">
         <p className="flex items-center gap-2 font-medium text-slate-200">
-          <ShieldCheck className="size-4 text-teal-400" aria-hidden />
+          <ShieldCheckIcon className="size-4 text-teal-400" aria-hidden />
           {hosted ? "Private server" : "Local processing"}
         </p>
         <p className="mt-1">

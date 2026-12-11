@@ -1,6 +1,8 @@
 "use client";
 
-import { ArrowRight, Download, Upload } from "lucide-react";
+import { ArrowRightIcon } from "@solar-icons/react/linear/arrow-right";
+import { DownloadMinimalisticIcon } from "@solar-icons/react/linear/download-minimalistic";
+import { UploadMinimalisticIcon } from "@solar-icons/react/linear/upload-minimalistic";
 import Link from "next/link";
 import { useState } from "react";
 import { DateRangePicker } from "@/components/date-range-picker";
@@ -44,7 +46,7 @@ function SectionHeader({ title, href, link }: { title: string; href: string; lin
       <CardTitle className="mb-0">{title}</CardTitle>
       <Link href={href} className="flex items-center gap-1 text-sm font-medium text-teal-700 hover:underline">
         {link}
-        <ArrowRight className="size-3.5" aria-hidden />
+        <ArrowRightIcon className="size-3.5" aria-hidden />
       </Link>
     </div>
   );
@@ -94,17 +96,17 @@ export default function Dashboard() {
             title="Download the approved invoices in the selected dates"
             className={buttonVariants({ variant: "outline" })}
           >
-            <Download className="size-4" aria-hidden />
+            <DownloadMinimalisticIcon className="size-4" aria-hidden />
             Export Excel
           </a>
         ) : (
           <Button variant="outline" disabled title="No approved invoices in the selected dates">
-            <Download className="size-4" aria-hidden />
+            <DownloadMinimalisticIcon className="size-4" aria-hidden />
             Export Excel
           </Button>
         )}
         <Link href="/upload" className={buttonVariants()}>
-          <Upload className="size-4" aria-hidden />
+          <UploadMinimalisticIcon className="size-4" aria-hidden />
           Upload invoice
         </Link>
       </PageHeader>
